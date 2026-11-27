@@ -1,0 +1,510 @@
+#EXTM3U
+#EXTINF:0,AR - AMERICA (720P)
+#EXTVLCOPT:network-caching=4000
+http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186519.ts
+#EXTINF:0,AR - EL TRECE (720P)
+#EXTVLCOPT:network-caching=4000
+http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186518.ts
+#EXTINF:0,AR - TELEFE (1080P)
+#EXTVLCOPT:network-caching=4000
+http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186517.ts
+#EXTINF:0,CINE - A&E (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a01s
+#EXTINF:0,CINE - A&E (1080P)
+http://181.225.190.242:8000/play/a002
+#EXTINF:0,CINE - AMC (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a01u
+#EXTINF:0,CINE - AMC (1080P)
+http://181.225.96.99:8000/play/a06b/index.m3u8
+#EXTINF:0,CINE - AMC SERIES (480P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a02m
+#EXTINF:0,CINE - AXN (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a01t
+#EXTINF:0,CINE - AXN (1080P)
+http://181.225.190.242:8000/play/a005
+#EXTINF:0,CINE - AZTECA CINEMA (1080P)
+http://181.225.190.242:8000/play/a006
+#EXTINF:0,CINE - AZTECA CLIC (1080P)
+http://181.225.190.242:8000/play/a007
+#EXTINF:0,CINE - CINE FAMILIAR (720P)
+http://181.225.190.242:8000/play/a00w
+#EXTINF:0,CINE - CINE HISPANO (720P)
+http://181.225.190.242:8000/play/a00x
+#EXTINF:0,CINE - CINE PREMIUM (720P)
+http://181.225.190.242:8000/play/a00y
+#EXTINF:0,CINE - CINECANAL (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a01x
+#EXTINF:0,CINE - CINECANAL (720P)
+http://181.225.190.242:8000/play/a00v
+#EXTINF:0,CINE - CINEMAX (1080P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/133790.ts
+#EXTINF:0,CINE - DEPELICULA (1080P)
+http://181.225.190.242:8000/play/a015
+#EXTINF:0,CINE - DHE (1080P)
+http://181.225.190.242:8000/play/a017
+#EXTINF:0,CINE - FMH FAMILY (1080P)
+http://181.225.96.99:8000/play/a01v/index.m3u8
+#EXTINF:0,CINE - FMH KIDS (720)
+http://181.225.96.99:8000/play/a01w/index.m3u8
+#EXTINF:0,CINE - FMH MOVIES (720P)
+http://181.225.96.99:8000/play/a01y/index.m3u8
+#EXTINF:0,CINE - FX (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a01w
+#EXTINF:0,CINE - FX (720P)
+http://181.225.190.242:8000/play/a01v
+#EXTINF:0,CINE - GOLDEN (1080P)
+#EXTVLCOPT:network-caching=4000
+http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186491.ts
+#EXTINF:0,CINE - GOLDEN (1080P)
+http://181.225.190.242:8000/play/a01y
+#EXTINF:0,CINE - GOLDEN EDGE (1080P)
+http://181.225.190.242:8000/play/a01w
+#EXTINF:0,CINE - GOLDEN EDGE (720P)
+#EXTVLCOPT:network-caching=4000
+http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186490.ts
+#EXTINF:0,CINE - GOLDEN PLUS (1080P)
+#EXTVLCOPT:network-caching=4000
+http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186492.ts
+#EXTINF:0,CINE - GOLDEN PREMIER (1080P)
+#EXTVLCOPT:network-caching=4000
+http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186479.ts
+#EXTINF:0,CINE - HBO (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a004
+#EXTINF:0,CINE - HBO 2 (1080P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/4962.ts
+#EXTINF:0,CINE - HBO FAMILY (1080P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a07v/index.m3u8?hls
+#EXTINF:0,CINE - HBO MUNDI (1080P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/135662.ts
+#EXTINF:0,CINE - HBO PLUS (1080P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/4964.ts
+#EXTINF:0,CINE - HBO POP (1080P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/5065.ts
+#EXTINF:0,CINE - HBO SIGNATURE (1080P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/4965.ts
+#EXTINF:0,CINE - HBO XTREME (1080P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/135677.ts
+#EXTINF:0,CINE - LIFETIME (1080P)
+http://181.225.190.242:8000/play/a029
+#EXTINF:0,CINE - MI TELE (1080P)
+http://181.225.190.242:8000/play/a02c
+#EXTINF:0,CINE - REWIND (720P)
+http://181.225.96.99:8000/play/a01z/index.m3u8
+#EXTINF:0,CINE - SONY CHANNEL (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a02r
+#EXTINF:0,CINE - SONY CHANNEL (1080P)
+http://181.225.190.242:8000/play/a02u
+#EXTINF:0,CINE - SONY CHANNEL (720P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/150112.ts
+#EXTINF:0,CINE - SONY CINE (720P)
+#EXTVLCOPT:network-caching=4000
+http://186.148.196.82:8001/play/a0a4
+#EXTINF:0,CINE - SONY MOVIES (1080P)
+http://181.225.190.242:8000/play/a02v
+#EXTINF:0,CINE - SPACE (1080P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a064/index.m3u8?hls
+#EXTINF:0,CINE - SPACE (1080P)
+http://181.225.190.242:8000/play/a02w
+#EXTINF:0,CINE - STAR CHANNEL (1080P)
+#EXTVLCOPT:network-caching=4000
+http://fivetv.org:25461/live/streamlive2026/uvM4jpv4VKPx/186489.ts
+#EXTINF:0,CINE - STAR CHANNEL (720P)
+http://181.225.190.242:8000/play/a02x
+#EXTINF:0,CINE - STUDIO UNIVERSAL (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a02o
+#EXTINF:0,CINE - STUDIO UNIVERSAL (1080P)
+http://181.225.190.242:8000/play/a02y
+#EXTINF:0,CINE - TCM (1080P)
+http://181.225.190.242:8000/play/a02z
+#EXTINF:0,CINE - TNT (1080P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a05y/index.m3u8?hls
+#EXTINF:0,CINE - TNT (1080P)
+http://181.225.190.242:8000/play/a03i
+#EXTINF:0,CINE - TNT SERIES (1080P)
+http://181.225.190.242:8000/play/a03j
+#EXTINF:0,CINE - UNIVERSAL (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a02p
+#EXTINF:0,CINE - UNIVERSAL CHANNEL (1080)
+http://181.225.190.242:8000/play/a03m
+#EXTINF:0,CINE - USA (1080P)
+http://181.225.190.242:8000/play/a03p
+#EXTINF:0,CINE - USA (480P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a02n
+#EXTINF:0,CINE - WARNER (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a002
+#EXTINF:0,CO - CARACOL (1080P)
+http://181.225.190.242:8000/play/a00o
+#EXTINF:0,CO - RCN (1080P)
+http://181.225.190.242:8000/play/a02n
+#EXTINF:0,CO - RCN 2 (1080P)
+http://181.225.190.242:8000/play/a02o
+#EXTINF:0,CR - CANAL 11 (480P)
+#EXTVLCOPT:network-caching=4000
+http://45.5.117.188:8000/play/a02w/index.m3u8
+#EXTINF:0,CR - CANAL 4 (480P)
+#EXTVLCOPT:network-caching=4000
+http://45.186.106.207:8000/play/a09t/index.m3u8
+#EXTINF:0,DEP - AZTECA DEPORTES (1080)
+http://181.225.190.242:8000/play/a009
+#EXTINF:0,DEP - CLARO SPORTS (1080P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/152495.ts
+#EXTINF:0,DEP - D SPORTS (1080P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/149989.ts
+#EXTINF:0,DEP - ESPN 1 (720P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a07l/index.m3u8?hls
+#EXTINF:0,DEP - ESPN 1 (720P)
+http://181.225.190.242:8000/play/a01l
+#EXTINF:0,DEP - ESPN 2 (720P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a06g/index.m3u8?hls
+#EXTINF:0,DEP - ESPN 2 (720P)
+http://181.225.190.242:8000/play/a01m
+#EXTINF:0,DEP - ESPN 3 (720P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a07g/index.m3u8?hls
+#EXTINF:0,DEP - ESPN 3 (720P)
+http://181.225.190.242:8000/play/a01n
+#EXTINF:0,DEP - ESPN 4 (720P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a065/index.m3u8?hls
+#EXTINF:0,DEP - ESPN 4 (720P)
+http://181.225.190.242:8000/play/a01o
+#EXTINF:0,DEP - ESPN 5 (1080P)
+http://181.225.190.242:8000/play/a01p
+#EXTINF:0,DEP - ESPN 5 (720P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a078/index.m3u8?hls
+#EXTINF:0,DEP - ESPN 6 (1080P)
+http://181.225.190.242:8000/play/a01q
+#EXTINF:0,DEP - ESPN 6 (720P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a05p/index.m3u8?hls
+#EXTINF:0,DEP - ESPN 7 (1080P)
+http://181.225.190.242:8000/play/a01r
+#EXTINF:0,DEP - ESPN 7 (720P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a087/index.m3u8?hls
+#EXTINF:0,DEP - ESPN PREMIUM (720P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a07t/index.m3u8?hls
+#EXTINF:0,DEP - L1 (1080P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a0gl/index.m3u8?hls
+#EXTINF:0,DEP - L1 MAX (1080P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a0g4/index.m3u8?hls
+#EXTINF:0,DEP - L1MAX (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a016
+#EXTINF:0,DEP - TNT SPORTS PREMIUM (1080P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/148459.ts
+#EXTINF:0,DEP - WINSPORTS (1080P)
+http://181.225.190.242:8000/play/a03r
+#EXTINF:0,ENT - ABN (1080P)
+http://181.225.190.242:8000/play/a004
+#EXTINF:0,ENT - ANIMAL PLANET (1080P)
+http://181.225.190.242:8000/play/a003
+#EXTINF:0,ENT - AZTECA INTERN (1080P)
+http://181.225.190.242:8000/play/a00a
+#EXTINF:0,ENT - CGTN (1080P)
+http://181.225.190.242:8000/play/a00u
+#EXTINF:0,ENT - DISCOVERY (1080P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a05s/index.m3u8?hls
+#EXTINF:0,ENT - DISCOVERY CHANNEL (1080P)
+http://181.225.190.242:8000/play/a019
+#EXTINF:0,ENT - DISCOVERY H&H (720P)
+http://181.225.190.242:8000/play/a01a
+#EXTINF:0,ENT - DISCOVERY SCIENCE (1080P)
+http://181.225.190.242:8000/play/a01c
+#EXTINF:0,ENT - DISTRITO COMEDIA (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a011
+#EXTINF:0,ENT - DISTRITO COMEDIA (1080P)
+http://181.225.190.242:8000/play/a01g
+#EXTINF:0,ENT - DW HD
+http://181.225.190.242:8000/play/a04q
+#EXTINF:0,ENT - E! (1080P)
+http://181.225.190.242:8000/play/a01i
+#EXTINF:0,ENT - EJTV (720P)
+http://181.225.190.242:8000/play/a01j
+#EXTINF:0,ENT - ENLACE (1080P)
+http://181.225.190.242:8000/play/a01k
+#EXTINF:0,ENT - HGTV (720P)
+http://181.225.190.242:8000/play/a020
+#EXTINF:0,ENT - HISTORY (1080P)
+http://181.225.190.242:8000/play/a022
+#EXTINF:0,ENT - HISTORY 2 (1080P)
+http://181.225.190.242:8000/play/a023
+#EXTINF:0,ENT - HOGARTV (1080P)
+http://181.225.190.242:8000/play/a024
+#EXTINF:0,ENT - ID DISCOVERY (720P)
+http://181.225.190.242:8000/play/a026
+#EXTINF:0,ENT - IVC (720P)
+http://181.225.190.242:8000/play/a027
+#EXTINF:0,ENT - LOVE NATURE (1080P)
+http://181.225.190.242:8000/play/a02a
+#EXTINF:0,ENT - NAT GEO (1080P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a05x/index.m3u8?hls
+#EXTINF:0,ENT - NATGEO (720)
+http://181.225.190.242:8000/play/a02i
+#EXTINF:0,ENT - NUTABE TV (1080P)
+http://181.225.190.242:8000/play/a02k
+#EXTINF:0,ENT - TELEMUNDO (1080P)
+http://181.225.190.242:8000/play/a039
+#EXTINF:0,ENT - TLC (1080)
+http://181.225.190.242:8000/play/a03e
+#EXTINF:0,ENT - UNIVISION (1080P)
+http://181.225.190.242:8000/play/a03n
+#EXTINF:0,ENT - ZOOM (1080P)
+http://181.225.190.242:8000/play/a03s
+#EXTINF:0,INF - BITME (1080P)
+http://181.225.190.242:8000/play/a00d
+#EXTINF:0,INF - CANAL INFANTIL (720P)
+http://181.225.190.242:8000/play/a00j
+#EXTINF:0,INF - CARTOON NETWORKS (1080P)
+http://181.225.190.242:8000/play/a00s
+#EXTINF:0,INF - CARTOONITO (1080P)
+http://181.225.190.242:8000/play/a00t
+#EXTINF:0,INF - DISCOVERY KIDS (720P)
+http://181.225.190.242:8000/play/a01b
+#EXTINF:0,INF - DISNEY CHANNEL (720P)
+http://181.225.190.242:8000/play/a01e
+#EXTINF:0,INF - DISNEY JUNIOR (720P)
+http://181.225.190.242:8000/play/a01f
+#EXTINF:0,INF - DREAMWORKS (1080P)
+http://181.225.190.242:8000/play/a01h
+#EXTINF:0,INF - NICKELODEON (1080P)
+http://181.225.190.242:8000/play/a02j
+#EXTINF:0,INF - TOONCAST (1080P)
+http://181.225.190.242:8000/play/a03k
+#EXTINF:0,INT - 24 HORAS (1080P)
+#EXTVLCOPT:network-caching=4000
+https://ztnr.rtve.es/ztnr/1694255.m3u8
+#EXTINF:0,INT - DW EN ESPAÑOL (1080P)
+#EXTVLCOPT:network-caching=4000
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
+#EXTINF:0,INT - FRANCE 24 (1080P)
+#EXTVLCOPT:network-caching=4000
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
+#EXTINF:0,MUS -  KIZZT (720P)
+http://181.225.96.99:8000/play/a01x/index.m3u8
+#EXTINF:0,MUS - 1HD MUSIC (1080P)
+#EXTVLCOPT:network-caching=4000
+http://176.118.197.101/1HD/index.m3u8
+#EXTINF:0,MUS - BANDAMAX (1080P)
+#EXTVLCOPT:network-caching=4000
+http://181.78.106.127:5000/play/ca064/index.m3u8
+#EXTINF:0,MUS - BANDAMAX (1080P)
+http://181.225.190.242:8000/play/a00c
+#EXTINF:0,MUS - COLOSAL (1080P)
+#EXTVLCOPT:network-caching=4000
+https://5eac7b031d945.streamlock.net/COLOSAL/COLOSAL/playlist.m3u8
+#EXTINF:0,MUS - COSMOVISION (1080P)
+http://181.225.190.242:8000/play/a012
+#EXTINF:0,MUS - HTV (1080P)
+http://181.225.190.242:8000/play/a025
+#EXTINF:0,MUS - HTV (480P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a03z/index.m3u8?hls
+#EXTINF:0,MUS - LA KALLE (1080P)
+http://181.225.190.242:8000/play/a028
+#EXTINF:0,MUS - MAGIC BG (720P)
+#EXTVLCOPT:network-caching=4000
+https://bss1.neterra.tv/magictv/magictv.m3u8
+#EXTINF:0,MUS - MAGIC TV (720P)
+#EXTVLCOPT:network-caching=4000
+https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
+#EXTINF:0,MUS - MIMUSICA POPULAR (720P)
+http://181.225.190.242:8000/play/a02d
+#EXTINF:0,MUS - MIMUSICA REGGAETON (720P)
+#EXTVLCOPT:network-caching=4000
+http://181.78.12.119:16123/play/ch53/index.m3u8
+#EXTINF:0,MUS - MIMUSICA REGGAETON (720P)
+http://181.225.190.242:8000/play/a02e
+#EXTINF:0,MUS - MIMUSICA ROMANTICA (720P)
+#EXTVLCOPT:network-caching=4000
+http://181.78.12.119:16123/play/ch54/index.m3u8
+#EXTINF:0,MUS - MIMUSICA ROMANTICA (720P)
+http://181.225.190.242:8000/play/a02f
+#EXTINF:0,MUS - MIMUSICA SALSA (720P)
+#EXTVLCOPT:network-caching=4000
+http://181.78.12.119:16123/play/ch55/index.m3u8
+#EXTINF:0,MUS - MIMUSICA SALSA (720P)
+http://181.225.190.242:8000/play/a02g
+#EXTINF:0,MUS - MTV (1080P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a068/index.m3u8?hls
+#EXTINF:0,MUS - MTV (1080P)
+http://181.225.190.242:8000/play/a02h
+#EXTINF:0,MUS - MUSIC TOP (1080P)
+#EXTVLCOPT:network-caching=4000
+http://stream-gtlc.telecentro.net.ar/hls/musictophls/main.m3u8
+#EXTINF:0,MUS - RETRO MUSIC (720P)
+#EXTVLCOPT:network-caching=4000
+https://newstream.mediawork.cz/retrotv/smil:retrotv_new.smil/playlist.m3u8?PlaylistM3UCL
+#EXTINF:0,MUS - RUMBA TV (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a01z
+#EXTINF:0,MUS - RUMBA TV (1080P)
+http://181.225.190.242:8000/play/a02r
+#EXTINF:0,MUS - TELEHIT (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a010
+#EXTINF:0,MUS - TELEHIT (720P)
+http://181.225.190.242:8000/play/a035
+#EXTINF:0,MUS - TELEHIT MUSICA (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a018
+#EXTINF:0,MUS - TELEHIT MUSICA (1080P)
+http://181.225.190.242:8000/play/a036
+#EXTINF:0,MUS - TELEHIT MUSICA PLUS (1080P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/2086.ts
+#EXTINF:0,MUS - TELENOSTALGIA (1080P)
+http://181.225.190.242:8000/play/a03a
+#EXTINF:0,MUS - TOP LATINO (404P)
+#EXTVLCOPT:network-caching=4000
+https://live-evg11.tv360.bitel.com.pe/bitel/toplatino/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
+#EXTINF:0,MUS - TOTALMUSIC (1080P)
+#EXTVLCOPT:network-caching=4000
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:0,MUS - TOTALMUSIC 00 (1080P)
+#EXTVLCOPT:network-caching=4000
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:0,MUS - TOTALMUSIC 80 (1080P)
+#EXTVLCOPT:network-caching=4000
+https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:0,MUS - TRACE LATINA (1080P)
+#EXTVLCOPT:network-caching=4000
+https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8
+#EXTINF:0,MUS - TRACE URBAN (1080P)
+#EXTVLCOPT:network-caching=4000
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:0,MUS - TV EXITOS (720P)
+#EXTVLCOPT:network-caching=4000
+https://streaming.grupomediosdelnorte.com:19360/tvexitos/tvexitos.m3u8
+#EXTINF:0,MUS - ZONA LATINA (480P)
+#EXTVLCOPT:network-caching=4000
+http://myultratv.com:8080/live/victorchavarriatv/d6smg6/57270.ts
+#EXTINF:0,MX - LAS ESTRELLAS (1080P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a07r/index.m3u8?hls
+#EXTINF:0,MX - LAS ESTRELLAS (1080P)
+http://181.225.190.242:8000/play/a00h
+#EXTINF:0,NOT - CABLE NOTICIAS (1080P)
+http://181.225.190.242:8000/play/a00e
+#EXTINF:0,NOT - CANAL CONGRESO (720P)
+http://181.225.190.242:8000/play/a00g
+#EXTINF:0,NOV - AZTECA CORAZON (720P)
+http://181.225.190.242:8000/play/a008
+#EXTINF:0,NOV - KANAL D DRAMA (1080P)
+#EXTVLCOPT:network-caching=4000
+https://amg01602-themahqfrance-vivekanald-samsungspain-uu2zn.amagi.tv/playlist/amg01602-themahqfrance-vivekanald-samsungspain/playlist.m3u8
+#EXTINF:0,NOV - PASIONES (1080P)
+#EXTVLCOPT:network-caching=4000
+http://38.226.49.253:8000/play/a06e/index.m3u8?hls
+#EXTINF:0,NOV - PASIONES (1080P)
+http://181.225.96.99:8000/play/a06k/index.m3u8
+#EXTINF:0,NOV - TLNOVELAS (1080P)
+#EXTVLCOPT:network-caching=4000
+http://167.249.23.102:8000/play/a0g8/index.m3u8
+#EXTINF:0,NOV - TLNOVELAS (1080P)
+http://181.225.190.242:8000/play/a03f
+#EXTINF:0,NOV - TNT NOVELAS (1080P)
+#EXTVLCOPT:network-caching=4000
+http://158.172.155.130:8000/play/a0at/index.m3u8
+#EXTINF:0,NOV - TNT NOVELAS (1080P)
+http://181.225.190.242:8000/play/a03h
+#EXTINF:0,NOV - TODO NOVELAS (1080P)
+#EXTVLCOPT:network-caching=4000
+https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
+#EXTINF:0,PE - AMERICA (1080P)
+#EXTVLCOPT:network-caching=4000
+http://190.93.224.42/AMERICA-TV/index.m3u8
+#EXTINF:0,PE - AMERICA (1080P)
+http://181.225.96.100:8000/play/a08o/index.m3u8
+#EXTINF:0,PE - AMERICA (W) (1080P)
+#EXTVLCOPT:network-caching=4000
+https://americatv.cdn.mdstrm.com/live-stream-secure/6099b04d9418ac082441dd74/publish/media_5000.m3u8?_Expires=1764911725&_Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9hbWVyaWNhdHYuY2RuLm1kc3RybS5jb20vbGl2ZS1zdHJlYW0tc2VjdXJlLzYwOTliMDRkOTQxOGFjMDgyNDQxZGQ3NC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzY0OTExNzI1fSwiSXBBZGRyZXNzIjp7IkFXUzpTb3VyY2VJcCI6IjE3OS42LjEwNS4zOS8zMiJ9fX1dfQ__&_Signature=ADMxLmOagfoN6PoTXbCMWtoKqMgoZpAezpN3uNPMCaxez07V~X1U8AXZgy1aG4RJgWOHwC8VhSuengU6ZabWNo2wTg0b~hGECBkfKTCuXd0GUpPiRb2KA4VLWqYSgzCDcpfVXyH~cDEpFZc7Ernz2u4N-rcukpDrQR-WjzXFKPrvtQ2Ko3VgKTdjYWiJPPNb0KlgA~sGIMzJ0DlDuOrJz3W7ZJBjwf~lVzTfGDBqDNvRvNgQKeTmrrS7YWMCBMsSuiQ2jSC4gPQsymfSXgpgkvumTQn80ux~Anqz8MHfZrLoLoJ0UU2fuE-mbBtir6MKLLmIA1AyOQFbBRICYcGHHQ__&_Key_Pair_Id=APKAICBOAD57CDQK6EDQ&aid=5b8ea6f89ff52d0770a144c4&uid=bogwo8ktYbcAnC7phEm1hY6DpIatKrtu&sid=C41K0x8cfl7EoWaiiG4VE6BpndEGvFL4&pid=cat6sxaCSYhnBhgWjIONAHg7b7urBp68&pid_dvr=HM2QF8YR7CEyFazLzMgHVKE7sYfhQ7dE&ref=https%3A%2F%2Ftvgo.americatv.com.pe%2F&without_cookies=false&listenerid=&dnt=true&access_token=EqwaMopx3KUmDSb5vSCfSl0UJ0P0yCjKknJntCsXVL8jSAYGOeLx7MxQf5HVcCOGTKovQuTuIo7&es=americatv.cdn.mdstrm.com&proto=https&pz=us&CMCD=cid%3D%226099b04d9418ac082441dd74%22%2Cmtp%3D11000%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22cat6sxaCSYhnBhgWjIONAHg7b7urBp68%22
+#EXTINF:0,PE - ATV (1080P)
+#EXTVLCOPT:network-caching=4000
+http://190.93.224.42/ATV/index.m3u8
+#EXTINF:0,PE - ATV + (1080P)
+#EXTVLCOPT:network-caching=4000
+http://200.48.65.77:8000/play/a01b
+#EXTINF:0,PE - EXITOSA (1080P)
+#EXTVLCOPT:network-caching=4000
+http://190.93.224.42/EXITOSA/index.m3u8
+#EXTINF:0,PE - GLOBAL (1080P)
+#EXTVLCOPT:network-caching=4000
+http://190.93.224.42/GLOBAL/index.m3u8
+#EXTINF:0,PE - LATELE (1080P)
+#EXTVLCOPT:network-caching=4000
+http://190.93.224.42/LA-TELE/index.m3u8
+#EXTINF:0,PE - LATINA (1080P)
+#EXTVLCOPT:network-caching=4000
+http://190.93.224.42/LATINA/index.m3u8
+#EXTINF:0,PE - LATINA (W) (1080P)
+#EXTVLCOPT:network-caching=4000
+https://jireh-6-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/latina/livestream0/chunks.m3u8?dpssid=b21425148404683229fdd452f&sid=ba5t1l1xb21328055256692aad250599a&ndvc=0
+#EXTINF:0,PE - LATINA CLASICOS (1080P)
+#EXTVLCOPT:network-caching=4000
+https://jireh-6-hls-video-us-isp.dps.live/hls-video/plus226/latina2/latina2.smil/latina2/livestream0/chunks.m3u8?dpssid=b21425148404683229fdd452f&sid=ba5t1l1xb21539790199692aae59c2880&ndvc=0
+#EXTINF:0,PE - LATINA NOTICIAS (1080P)
+#EXTVLCOPT:network-caching=4000
+https://jireh-6-hls-video-us-isp.dps.live/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/latina/livestream0/chunks.m3u8?dpssid=b21425148404683229fdd452f&sid=ba5t1l1xb21328055256692aad250599a&ndvc=0
+#EXTINF:0,PE - MOVISTAR PLUS (720P)
+#EXTVLCOPT:network-caching=4000
+http://magmas.xyz:80/live/mrCarter2025/tap00stv3846282/3327.ts
+#EXTINF:0,PE - PANAMERICANA (1080P)
+#EXTVLCOPT:network-caching=4000
+http://45.171.108.253:8888/PANAMERICANA/index.m3u8
+#EXTINF:0,PE - RPP (1080P)
+#EXTVLCOPT:network-caching=4000
+http://190.93.224.42/RPP/index.m3u8
+#EXTINF:0,PE - TELELIMA (1080P)
+#EXTVLCOPT:network-caching=4000
+https://live-evg11.tv360.bitel.com.pe/bitel/telelimaSRT/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
+#EXTINF:0,PE - TRIVU (1080P)
+#EXTVLCOPT:network-caching=4000
+http://190.93.224.42/TRIVU-TV/index.m3u8
+#EXTINF:0,PE - TV PERU (1080P)
+#EXTVLCOPT:network-caching=4000
+http://190.93.224.42/TV-PERU/index.m3u8
+#EXTINF:0,PE - UTV (1080P)
+#EXTVLCOPT:network-caching=4000
+https://live-evg11.tv360.bitel.com.pe/bitel/utv/chunks.m3u8?manifestfilter=video_bitrate:1-10000000
+#EXTINF:0,PE - WILLAX (1080P)
+#EXTVLCOPT:network-caching=4000
+http://190.93.224.42/WILLAX/index.m3u8
+#EXTINF:0,VE - VPLUS (1080P)
+http://181.225.190.242:8000/play/a03q
